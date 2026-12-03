@@ -13,13 +13,13 @@ short from_2_to_10 (int t, short b, short c) {
 
 int main(){
     short a,b,c; cin >> a >> b >> c;
-    int y; cin >> y;
+    int y; cin >> y; 
     y /= 50;
 
     if (y < 2) {
         if (c < y) {cout << 0 << endl;}
         else {cout << 1 << endl;}
-        return 0;
+        return 0; 
     }
 
     else if (y >= 10) {
