@@ -11,11 +11,9 @@ int main () {
     vector<int> drain(m, 0);
     int i, j;
 
-    for (i = 0; i < n; i++){
-        cin >> s[i];
-    }
     //setup faucet
     for (i = 0; i < n; i++){
+        cin >> s[i];
         for (j = 0; j < m; j++){
             if (s[i][j] == 'o') {
                 faucet[i]++;
